@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Change Text Example</title>
+  </head>
+  <body>
+    <h1>Change Text on Button Click</h1>
+
+    <p id="message">This is the original text.</p>
+
+    <button id="changeTextBtn">Change Text</button>
+
+    <script>
+        let para=document.querySelector("#message");
+        let btn=document.querySelector("#changeTextBtn");
+
+        btn.addEventListener("click",change);
+
+        function change(){
+            para.textContent="BATAN-DABATE-HI-BADAL-GAYA";
+            para.style.color="green";
+
+        }
+    </script>
+  </body>
+</html>
